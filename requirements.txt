@@ -27,6 +27,7 @@ pydantic-settings==2.2.1
 
 # Database & ORM
 sqlalchemy>=2.0.0
+psycopg[binary]>=3.1.10
 
 # Authentication
 PyJWT>=2.8.0
